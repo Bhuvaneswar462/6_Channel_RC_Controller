@@ -80,15 +80,12 @@ if ( now - lastRecvTime > 1000 ) {
 ResetData();
 }
 
-ch_width_4 = map(data.yaw,      0, 255, 1000, 2000);     // pin D5 (PWM signal)
-ch_width_2 = map(data.pitch,    0, 255, 1000, 2000);     // pin D3 (PWM signal)
-ch_width_3 = map(data.throttle, 0, 255, 1000, 2000);     // pin D4 (PWM signal)
-ch_width_1 = map(data.roll,     0, 255, 1000, 2000);     // pin D2 (PWM signal)
-
-ch_width_5 = map(data.aux1,     0, 255, 1000, 2000);     // pin D6 (PWM signal)
-ch_width_6 = map(data.aux2,     0, 255, 1000, 2000);     // pin D7 (PWM signal)
-
-// Write the PWM signal | PWM sinyaller çıkışlara gönderiliyor
+ch_width_4 = map(data.yaw,      0, 255, 1000, 2000);  
+ch_width_2 = map(data.pitch,    0, 255, 1000, 2000);  
+ch_width_3 = map(data.throttle, 0, 255, 1000, 2000);  
+ch_width_1 = map(data.roll,     0, 255, 1000, 2000); 
+ch_width_5 = map(data.aux1,     0, 255, 1000, 2000); 
+ch_width_6 = map(data.aux2,     0, 255, 1000, 2000); 
 ch1.writeMicroseconds(ch_width_1);
 ch2.writeMicroseconds(ch_width_2);
 ch3.writeMicroseconds(ch_width_3);
@@ -97,3 +94,4 @@ ch5.writeMicroseconds(ch_width_5);
 ch6.writeMicroseconds(ch_width_6);
 
 }
+
