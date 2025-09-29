@@ -1,5 +1,3 @@
-//  6 Channel Receiver | 6 Kanal Alıcı
-//  PWM output on pins D2, D3, D4, D5, D6, D7 (Çıkış pinleri)
 
 #include <SPI.h>
 #include <nRF24L01.h>
@@ -97,4 +95,5 @@ ch3.writeMicroseconds(ch_width_3);
 ch4.writeMicroseconds(ch_width_4);
 ch5.writeMicroseconds(ch_width_5);
 ch6.writeMicroseconds(ch_width_6);
+
 }
